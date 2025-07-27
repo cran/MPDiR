@@ -13,7 +13,7 @@ thresh.est(p, obj)
   \item{obj}{ object inheriting from class \sQuote{glm} from a fit with a binomial family. }
 }
 \details{
-  Calculates the stimulus level(s) for a probit model of a psychometric function for given levels of performance.  For a more general version, see \link[MASS]{dose.p} in pkg{MASS}.
+  Calculates the stimulus level(s) for a probit model of a psychometric function for given levels of performance.  For a more general version, see \link[MASS]{dose.p} in \pkg{MASS}.
 }
 \value{
  Vector of numeric indicating the stimulus levels for the given performance levels.

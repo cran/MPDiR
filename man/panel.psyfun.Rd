@@ -20,7 +20,7 @@ panel.psyfun(x, y, n, lnk = "logit", ...)
 \value{
  Nothing returned.  Function just used for its side-effects of producing a graph within a panel function.}
 \author{Kenneth Knoblauch}
-\seealso{See also as \code{\link{lattice}}}
+\seealso{See also as \code{\link[lattice]{lattice}}}
 \examples{
 lattice::xyplot(Pc ~ Phaseshift | WaveForm + TempFreq + 
 	Direction, Vernier, layout = c(4, 2),

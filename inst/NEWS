@@ -1,3 +1,6 @@
+version 0.3
+    corrected note on package citation in Rd file
+
 version 0.2
    corrected version misalignment in package man page and Description file
 
